@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <title>Jogos de Game</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Personalização simples */
+        body {
+            font-family: 'Arial', sans-serif;
+        }
+        .section-title {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: #333;
+        }
+        .content-section {
+            padding: 2rem 0;
+        }
+        .intro-text {
+            font-size: 1.1rem;
+            color: #555;
+        }
+        .footer {
+            background-color: #f1f1f1;
+            padding: 1rem;
+        }
+        .footer p, .footer i {
+            margin: 0.5rem;
+        }
+        .acessibilidade-btn {
+            background-color: #0056b3;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        .acessibilidade-options {
+            display: none;
+            margin-top: 10px;
+        }
+        .acessibilidade-options button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            margin: 5px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="p-5">
+        <nav class="container d-flex justify-content-between align-items-center">
+            <h1 class="text-white">Jogos de Game</h1>
+            <ul class="nav mt-5">
+                <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+            </ul>
+            <div id="acessibilidade" class="acessibilidade-btn-container">
+                <button id="botao-acessibilidade" class="acessibilidade-btn">Acessibilidade</button>
+                <div id="opcoes-acessibilidade" class="acessibilidade-options">
+                    <button id="aumentar-fonte">A+</button>
+                    <button id="diminuir-fonte">A-</button>
+                    <button id="alterna-contraste">Contraste</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+
+        <section id="inicio" class="content-section">
+            <h2 class="section-title">Bem-vindo ao mundo dos jogos!</h2>
+            <p class="intro-text">
+                Os jogos são uma forma de entretenimento que transcende gerações. Seja para escapar para mundos fantásticos ou competir com amigos, a indústria de jogos é uma das maiores e mais dinâmicas do mundo. Desde consoles até PCs e dispositivos móveis, as possibilidades são infinitas. Se você é um fã de jogos ou está começando agora, há algo sempre novo para explorar.
+            </p>
+            <a href="#sobre" class="btn btn-primary btn-lg">Saiba mais</a>
+        </section>
+
+        <section id="sobre" class="content-section">
+            <h2 class="section-title">Sobre Jogos de Game</h2>
+            <p class="intro-text">
+                Na Jogos de Game, estamos apaixonados por tudo relacionado a videogames. Desde a história dos jogos clássicos até as últimas inovações tecnológicas, nossa missão é fornecer aos entusiastas do mundo dos games conteúdo interessante, notícias sobre lançamentos e dicas valiosas. Se você é um gamer, aqui é o seu lugar.
+            </p>
+        </section>
+
+        <section id="contato" class="content-section">
+            <h2 class="section-title">Entre em Contato</h2>
+            <p class="intro-text">Tem alguma dúvida ou sugestão? Entre em contato conosco!</p>
+            <form>
+                <div class="form-group mb-3">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" class="form-control" placeholder="Digite seu nome completo">
+                </div>
+                <div class="form-group mb-3">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" class="form-control" placeholder="Digite seu e-mail">
+                </div>
+                <div class="form-group mb-3">
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" class="form-control" rows="4" placeholder="Escreva sua mensagem"></textarea>
+                </div>
+                <div class="d-grid gap-2">
+                    <button type="submit" class="btn btn-primary btn-lg">Enviar Mensagem</button>
+                </div>
+            </form>
+            <p class="mt-4">Ou envie um e-mail diretamente para <strong>jaquemat24@gmail.com</strong></p>
+        </section>
+
+    </main>
+
+    <footer class="footer text-center">
+        <p>Acesse nossas redes:</p>
+        <i class="bi bi-whatsapp"></i>
+        <i class="bi bi-instagram"></i>
+        <i class="bi bi-tiktok"></i>
+        <p class="mt-3">Desenvolvido por Jogos de Game. Projeto fictício sem fins comerciais.</p>
+    </footer>
+
+    <script>
+        // Função para mostrar e esconder as opções de acessibilidade
+        document.getElementById('botao-acessibilidade').onclick = function() {
+            var options = document.getElementById('opcoes-acessibilidade');
+            options.style.display = options.style.display === 'block' ? 'none' : 'block';
+        };
+
+        // Função para aumentar o tamanho da fonte
+        document.getElementById('aumentar-fonte').onclick = function() {
+            document.body.style.fontSize = '1.2rem';
+        };
+
+        // Função para diminuir o tamanho da fonte
+        document.getElementById('diminuir-fonte').onclick = function() {
+            document.body.style.fontSize = '1rem';
+        };
+
+        // Função para alternar o contraste
+        document.getElementById('alterna-contraste').onclick = function() {
+            document.body.classList.toggle('alto-contraste');
+        };
+    </script>
+
+</body>
+
+</html>
